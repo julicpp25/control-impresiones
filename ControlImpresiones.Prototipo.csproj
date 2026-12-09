@@ -14,4 +14,10 @@
     <PackageReference Include="PDFtoImage" Version="4.*" />
   </ItemGroup>
 
+  <!-- Los proyectos WPF quitan estos "using" implicitos; se agregan de vuelta -->
+  <ItemGroup>
+    <Using Include="System.IO" />
+    <Using Include="System.Threading" />
+  </ItemGroup>
+
 </Project>
